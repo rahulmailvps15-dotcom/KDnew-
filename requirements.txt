@@ -1,0 +1,18 @@
+pyTelegramBotAPI
+requests
+psutil
+{
+  "message": "    from flask import Flask",
+  "severity": "error",
+  "attributes": {
+    "level": "error"
+  },
+  "tags": {
+    "project": "37be8096-d623-4afa-83e5-16768cf0ec32",
+    "environment": "2e8c55d9-74cc-44be-a4d5-7f13438c520c",
+    "service": "ef9082c6-c225-4538-9008-3850ffd1d76d",
+    "deployment": "d245ea0e-f227-4cdc-b6ab-c44c282f8596",
+    "replica": "497f32dc-b2f1-4f3d-ac0f-95b2c9a3ddfc"
+  },
+  "timestamp": "2026-07-17T06:49:19.541690413Z"
+}
